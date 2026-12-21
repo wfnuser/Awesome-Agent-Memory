@@ -76,6 +76,7 @@ And serving three functional roles:
 | 2026.01 | Mem-α: Learning Memory Construction via RL                                 | ICLR 2026          | [paper](https://arxiv.org/abs/2509.25911)                                          | RL for complex multi-component memory; generalizes 20K→400K+ tokens         |
 | 2025.08 | Memory-R1: Enhancing LLM Agents to Manage Memories via RL                  | arXiv              | [paper](https://arxiv.org/abs/2508.19828)                                          | RL-driven memory CRUD operations                                            |
 | 2025.11 | MemSearcher: Training LLMs to Reason, Search and Manage Memory via E2E RL  | arXiv              | [paper](https://arxiv.org/abs/2511.02805)                                          | Unified search + memory management with RL                                  |
+| Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | ReMynd | - | [remyndai.com](https://remyndai.com) | - |
 
 ### Long-term Conversational Memory
 
