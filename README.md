@@ -93,6 +93,7 @@ And serving three functional roles:
 
 | Date    | Title                                                          | Venue | Links                                     | Key Idea                                           |
 | ------- | -------------------------------------------------------------- | ----- | ----------------------------------------- | -------------------------------------------------- |
+| 2026.11 | Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction | arXiv | [paper](https://arxiv.org/abs/2611.10439) | Assigns each extracted lesson to a user-agent, user, agent, or global scope by who benefits and what it may disclose |
 | 2025.12 | MemVerse: Multimodal Memory for Lifelong Learning Agents       | arXiv | [paper](https://arxiv.org/abs/2512.03627) | Multimodal memory across agent lifetimes           |
 | 2025.10 | LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems | arXiv | [paper](https://arxiv.org/abs/2510.04851) | Modular, composable memory for workflow automation |
 | 2025.11 | RCR-Router: Role-Aware Context Routing for Multi-Agent Systems | arXiv | [paper](https://arxiv.org/abs/2508.04903) | Structured memory routing across agent roles       |
